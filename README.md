@@ -2,13 +2,13 @@
 
 **Features:**
 
-*-Add Tasks: A simple input field to quickly add new items to your list.*
+*-Add Tasks*
 
-*-Mark as Complete: Click the checkmark to cross off a task when you're done.*
+*-Mark as Complete*
 
-*-Edit Tasks: Need to change something? Just click the pencil icon to edit the text of any task.*
+*-Edit Tasks*
 
-*-Delete Tasks: Remove items from your list with a single click.*
+*-Delete Tasks*
 
 **To build this, I used:**
 
@@ -17,3 +17,7 @@
 *CSS: For styling and responsiveness.*
 
 *Vanilla JavaScript: All the functionality, from adding and deleting tasks to saving to local storage, was handled with plain JavaScript.*
+
+**Live demo**
+
+*https://himanshudalmia.github.io/vanilla-js-todo-app/*
